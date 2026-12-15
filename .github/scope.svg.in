@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="374" viewBox="0 0 1080 374" role="img" aria-labelledby="title">
+  <title id="title">$description, $start to $end</title>
+  <defs>
+    <pattern id="grid" x="64" y="68" width="49" height="25" patternUnits="userSpaceOnUse">
+      <path d="M49 0H0V25" stroke="#55574e" stroke-width="1.5" fill="none"/>
+    </pattern>
+    <linearGradient id="trail" x2="0" y2="1">
+      <stop stop-color="#ff6429" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff6429" stop-opacity=".06"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="64" y="66" width="980" height="155"/></clipPath>
+    <style>
+      text { font: bold 19px 'Liberation Mono', 'Courier New', monospace; fill: #f4f1e8 }
+      .axis { fill: #c6c6b8; font-size: 16px }
+      .reading { font-size: 46px; fill: #ff713b; letter-spacing: -2px }
+      .unit { font-size: 17px; fill: #c6c6b8 }
+      #scan { opacity: 0 }
+      @media (prefers-reduced-motion: no-preference) {
+        #scan { opacity: .65; animation: sweep 10s linear infinite }
+      }
+      @keyframes sweep { from { transform: translateX(0) } to { transform: translateX(984px) } }
+    </style>
+  </defs>
+  <rect width="1080" height="374" rx="10" fill="#191a17"/>
+  <circle cx="38" cy="34" r="7" fill="#ff6429"/>
+  <text x="60" y="41" letter-spacing="1">DAILY CONTRIBUTIONS</text>
+  <text x="1044" y="41" text-anchor="end">$start — $end</text>
+  <rect x="64" y="68" width="980" height="150" fill="url(#grid)" stroke="#717369"/>
+  <path d="M64 143H1044" stroke="#83857c" stroke-dasharray="3 5"/>
+  <g text-anchor="end">
+    <text class="axis" x="51" y="74">$ceiling</text>
+    <text class="axis" x="51" y="149">$middle</text>
+    <text class="axis" x="51" y="223">0</text>
+  </g>
+  <path d="M64 218L$points L1044 218Z" fill="url(#trail)"/>
+  <polyline points="$points" fill="none" stroke="#ff6429" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g clip-path="url(#screen)">
+    <path id="scan" d="M62 66V221" stroke="#fff2cf" stroke-width="2"/>
+  </g>
+  <path d="M32 249H1048M360 269V350M720 269V350" stroke="#5d5f56"/>
+  <text class="reading" x="36" y="324">$total</text>
+  <text x="155" y="302">CONTRIBUTIONS</text>
+  <text class="unit" x="155" y="330">90 DAYS</text>
+  <text class="reading" x="394" y="324">$merged</text>
+  <text x="498" y="302">SPEC KIT PRs</text>
+  <text class="unit" x="498" y="330">MERGED · ALL TIME</text>
+  <text class="reading" x="753" y="324">$repos</text>
+  <text x="846" y="302">PUBLIC REPOS</text>
+  <text class="unit" x="846" y="330">COMMITS · 90 DAYS</text>
+</svg>

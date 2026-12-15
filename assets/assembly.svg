@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 294" width="1080" height="294" role="img" aria-labelledby="title">
+  <title id="title">01 The engine — 02 The controls — 03 The playbook</title>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#c5c2b8"/>
+    </pattern>
+    <g id="panel">
+      <rect x="-175" width="350" height="294" rx="8" fill="#f4f1e8"/>
+      <rect x="-166" y="9" width="332" height="198" fill="url(#grid)"/>
+      <path d="M-151 222H151" stroke="#191a17" stroke-width="2"/>
+      <rect x="-151" y="239" width="46" height="33" rx="2" fill="#ff541c"/>
+    </g>
+    <path id="gear" d="M-12-103H12L16-86 29-82 42-95 62-83 57-65 66-56 84-61 96-41 83-28 87-15 104-11V11L87 15 83 28 96 41 84 61 66 56 57 65 62 83 42 95 29 82 16 86 12 103H-12L-16 86-29 82-42 95-62 83-57 65-66 56-84 61-96 41-83 28-87 15-104 11V-11L-87-15-83-28-96-41-84-61-66-56-57-65-62-83-42-95-29-82-16-86Z"/>
+    <g id="dial">
+      <path d="M-20 0v16a20 11 0 0 0 40 0V0" fill="#191a17"/>
+      <ellipse rx="20" ry="11" fill="#faf8ef"/>
+      <path d="M0 0l9-8" stroke-width="4"/>
+    </g>
+    <g id="switch">
+      <path d="M0 0l21-9 16 7-21 9Z" fill="#ff541c"/>
+      <path d="M0 0v5l16 7 21-9v-5l-21 9Z" fill="#191a17"/>
+    </g>
+  </defs>
+  <use href="#panel" x="175"/><use href="#panel" x="540"/><use href="#panel" x="905"/>
+  <g stroke="#191a17" stroke-width="2.5" stroke-linejoin="round" fill="#faf8ef">
+    <g transform="translate(175 113)">
+      <path d="M-130 0h260M0-98V90" stroke-dasharray="6 5" stroke-width="1.3"/>
+      <g transform="translate(0 21) scale(1 .59)" fill="#191a17" stroke-width="4">
+        <use href="#gear" y="8"/><use href="#gear"/><use href="#gear" y="-8"/>
+        <use href="#gear" y="-16"/><use href="#gear" y="-24" fill="#faf8ef"/>
+        <circle cy="-24" r="64" fill="#c1beb4"/>
+        <circle cy="-24" r="50"/>
+      </g>
+      <path d="M-47-10v27a47 26 0 0 0 94 0v-27" fill="#ff541c"/>
+      <ellipse cy="-10" rx="47" ry="26" fill="#ff541c"/>
+      <ellipse cy="-10" rx="25" ry="14" fill="#191a17"/>
+      <path d="M-24-71v27a24 13 0 0 0 48 0v-27" fill="#b9b6ab"/>
+      <ellipse cy="-71" rx="24" ry="13"/>
+      <ellipse cy="-71" rx="10" ry="5" fill="#191a17"/>
+      <path d="M-22-39v29m44-29v29" stroke-dasharray="4 4" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(540 114)">
+      <path d="M-118-8v40L-12 84l130-55V-12" fill="#191a17"/>
+      <path d="M-118-8v40L-12 84V44" fill="#bbb8ac"/>
+      <path d="M-118-8L12-63 118-12-12 44Z"/>
+      <path d="M-107 8l44 22m-44-14 44 22m-44-14 44 22" stroke-width="3"/>
+      <path d="M-46 40l21 10v16l-21-10Z" fill="#ff541c"/>
+      <g transform="translate(0 -4)">
+        <use href="#dial" x="-70" y="-26"/><use href="#dial" x="-23" y="-46"/><use href="#dial" x="24" y="-66"/>
+        <use href="#switch" x="-53" y="12"/><use href="#switch" x="-24" y="0"/>
+        <path d="M16-8l48-21 26 12-48 21Z" fill="#191a17"/>
+        <path d="M36-9l6-3 7 1 1-7 10 1 8-4" stroke="#ff541c" fill="none"/>
+      </g>
+      <path d="M7 59l49-21" stroke="#f4f1e8" stroke-width="3"/>
+      <circle cx="91" cy="25" r="5" stroke="none" fill="#ff541c"/>
+    </g>
+    <g transform="translate(905 111)">
+      <path d="M-118 36L-18 83 118 24 18-23Z" fill="#191a17"/>
+      <path d="M-118 22v14L-18 83V69Z" fill="#bbb8ac"/>
+      <path d="M-118 22L-18 69 118 10 18-37Z" fill="#ff541c"/>
+      <path d="M-111 13v-9l47-67L40-13-8 51v10Z" fill="#bbb8ac"/>
+      <path d="M-111 4l47-75L40-22-8 53Z"/>
+      <path d="M-8 53v9l116-51V2Z" fill="#bbb8ac"/>
+      <path d="M-8 53L40-22Q76-35 108 2Z"/>
+      <path d="M-82-9l26-41 67 32-27 41Z" fill="#ff541c"/>
+      <path d="M-64-17l15 7 14-21 18 9-14 21 15 7M28 26l52-23M39 11l32-14M48-2l14-6" fill="none" stroke-width="3"/>
+      <path d="M31 45l19-8 22 14-13-1-5 9Z" fill="#ff541c"/>
+    </g>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="24" fill="#191a17">
+    <text x="47" y="264" text-anchor="middle">01</text><text x="85" y="264">THE ENGINE</text>
+    <text x="412" y="264" text-anchor="middle">02</text><text x="450" y="264">THE CONTROLS</text>
+    <text x="777" y="264" text-anchor="middle">03</text><text x="815" y="264">THE PLAYBOOK</text>
+  </g>
+</svg>

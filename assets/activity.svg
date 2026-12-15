@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="374" viewBox="0 0 1080 374" role="img" aria-labelledby="title">
+  <title id="title">343 contributions and commits in 8 public repositories over 90 days, 15 merged Spec Kit PRs all time, 2026-09-17 to 2026-12-15</title>
+  <defs>
+    <pattern id="grid" x="64" y="68" width="49" height="25" patternUnits="userSpaceOnUse">
+      <path d="M49 0H0V25" stroke="#55574e" stroke-width="1.5" fill="none"/>
+    </pattern>
+    <linearGradient id="trail" x2="0" y2="1">
+      <stop stop-color="#ff6429" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff6429" stop-opacity=".06"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="64" y="66" width="980" height="155"/></clipPath>
+    <style>
+      text { font: bold 19px 'Liberation Mono', 'Courier New', monospace; fill: #f4f1e8 }
+      .axis { fill: #c6c6b8; font-size: 16px }
+      .reading { font-size: 46px; fill: #ff713b; letter-spacing: -2px }
+      .unit { font-size: 17px; fill: #c6c6b8 }
+      #scan { opacity: 0 }
+      @media (prefers-reduced-motion: no-preference) {
+        #scan { opacity: .65; animation: sweep 10s linear infinite }
+      }
+      @keyframes sweep { from { transform: translateX(0) } to { transform: translateX(984px) } }
+    </style>
+  </defs>
+  <rect width="1080" height="374" rx="10" fill="#191a17"/>
+  <circle cx="38" cy="34" r="7" fill="#ff6429"/>
+  <text x="60" y="41" letter-spacing="1">DAILY CONTRIBUTIONS</text>
+  <text x="1044" y="41" text-anchor="end">2026-09-17 — 2026-12-15</text>
+  <rect x="64" y="68" width="980" height="150" fill="url(#grid)" stroke="#717369"/>
+  <path d="M64 143H1044" stroke="#83857c" stroke-dasharray="3 5"/>
+  <g text-anchor="end">
+    <text class="axis" x="51" y="74">40</text>
+    <text class="axis" x="51" y="149">20</text>
+    <text class="axis" x="51" y="223">0</text>
+  </g>
+  <path d="M64 218L64.0,218.0 75.0,199.2 86.0,203.0 97.0,101.8 108.0,113.0 119.1,210.5 130.1,195.5 141.1,180.5 152.1,191.8 163.1,188.0 174.1,218.0 185.1,184.2 196.1,214.2 207.1,206.8 218.2,218.0 229.2,214.2 240.2,210.5 251.2,218.0 262.2,218.0 273.2,214.2 284.2,195.5 295.2,218.0 306.2,214.2 317.3,173.0 328.3,210.5 339.3,218.0 350.3,218.0 361.3,218.0 372.3,131.8 383.3,154.2 394.3,71.8 405.3,180.5 416.4,206.8 427.4,214.2 438.4,210.5 449.4,206.8 460.4,210.5 471.4,218.0 482.4,214.2 493.4,199.2 504.4,210.5 515.5,214.2 526.5,206.8 537.5,214.2 548.5,218.0 559.5,199.2 570.5,214.2 581.5,218.0 592.5,218.0 603.6,218.0 614.6,210.5 625.6,218.0 636.6,218.0 647.6,218.0 658.6,206.8 669.6,199.2 680.6,218.0 691.6,218.0 702.7,218.0 713.7,218.0 724.7,218.0 735.7,218.0 746.7,210.5 757.7,214.2 768.7,218.0 779.7,218.0 790.7,210.5 801.8,199.2 812.8,218.0 823.8,214.2 834.8,218.0 845.8,218.0 856.8,218.0 867.8,184.2 878.8,214.2 889.8,218.0 900.9,218.0 911.9,218.0 922.9,218.0 933.9,214.2 944.9,214.2 955.9,218.0 966.9,218.0 977.9,218.0 988.9,218.0 1000.0,218.0 1011.0,191.8 1022.0,143.0 1033.0,135.5 1044.0,206.8 L1044 218Z" fill="url(#trail)"/>
+  <polyline points="64.0,218.0 75.0,199.2 86.0,203.0 97.0,101.8 108.0,113.0 119.1,210.5 130.1,195.5 141.1,180.5 152.1,191.8 163.1,188.0 174.1,218.0 185.1,184.2 196.1,214.2 207.1,206.8 218.2,218.0 229.2,214.2 240.2,210.5 251.2,218.0 262.2,218.0 273.2,214.2 284.2,195.5 295.2,218.0 306.2,214.2 317.3,173.0 328.3,210.5 339.3,218.0 350.3,218.0 361.3,218.0 372.3,131.8 383.3,154.2 394.3,71.8 405.3,180.5 416.4,206.8 427.4,214.2 438.4,210.5 449.4,206.8 460.4,210.5 471.4,218.0 482.4,214.2 493.4,199.2 504.4,210.5 515.5,214.2 526.5,206.8 537.5,214.2 548.5,218.0 559.5,199.2 570.5,214.2 581.5,218.0 592.5,218.0 603.6,218.0 614.6,210.5 625.6,218.0 636.6,218.0 647.6,218.0 658.6,206.8 669.6,199.2 680.6,218.0 691.6,218.0 702.7,218.0 713.7,218.0 724.7,218.0 735.7,218.0 746.7,210.5 757.7,214.2 768.7,218.0 779.7,218.0 790.7,210.5 801.8,199.2 812.8,218.0 823.8,214.2 834.8,218.0 845.8,218.0 856.8,218.0 867.8,184.2 878.8,214.2 889.8,218.0 900.9,218.0 911.9,218.0 922.9,218.0 933.9,214.2 944.9,214.2 955.9,218.0 966.9,218.0 977.9,218.0 988.9,218.0 1000.0,218.0 1011.0,191.8 1022.0,143.0 1033.0,135.5 1044.0,206.8" fill="none" stroke="#ff6429" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g clip-path="url(#screen)">
+    <path id="scan" d="M62 66V221" stroke="#fff2cf" stroke-width="2"/>
+  </g>
+  <path d="M32 249H1048M360 269V350M720 269V350" stroke="#5d5f56"/>
+  <text class="reading" x="36" y="324">343</text>
+  <text x="155" y="302">CONTRIBUTIONS</text>
+  <text class="unit" x="155" y="330">90 DAYS</text>
+  <text class="reading" x="394" y="324">15</text>
+  <text x="498" y="302">SPEC KIT PRs</text>
+  <text class="unit" x="498" y="330">MERGED · ALL TIME</text>
+  <text class="reading" x="753" y="324">8</text>
+  <text x="846" y="302">PUBLIC REPOS</text>
+  <text class="unit" x="846" y="330">COMMITS · 90 DAYS</text>
+</svg>
