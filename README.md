@@ -11,10 +11,8 @@ the code, where should a developer step in?
 ![Three parts of my Spec Kit setup: the engine, the controls and the playbook](assets/assembly.svg)
 
 **01 — [GitHub Spec Kit](https://github.com/github/spec-kit) · Contributor**<br>
-I work on the workflow engine, from [composing workflows](https://github.com/github/spec-kit/pull/4764)
-to [parsing expressions](https://github.com/github/spec-kit/pull/5171) and
-[installing custom steps](https://github.com/github/spec-kit/pull/4769).
-[All my merged PRs →](https://github.com/github/spec-kit/pulls?q=is%3Apr+author%3Amarkuswondrak+is%3Amerged)
+I use Spec Kit in my own projects and contribute back, mostly to the workflow engine.
+[Contributions →](https://github.com/github/spec-kit/pulls?q=is%3Apr+author%3Amarkuswondrak+is%3Amerged)
 
 **02 — [Workflow Cockpit](https://github.com/markuswondrak/spec-kit-workflow-cockpit) · Creator**<br>
 Let agents execute. Keep the decisions. I built a terminal UI to follow a run,
