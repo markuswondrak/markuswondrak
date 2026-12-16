@@ -10,15 +10,15 @@ the code, where should a developer step in?
 
 ![Three parts of my Spec Kit setup: the engine, the controls and the playbook](assets/assembly.svg)
 
-**01 — [GitHub Spec Kit](https://github.com/github/spec-kit) · Contributor**<br>
+**[GitHub Spec Kit](https://github.com/github/spec-kit) · Contributor**<br>
 I use Spec Kit in my own projects and contribute back, mostly to the workflow engine.
 [Contributions →](https://github.com/github/spec-kit/pulls?q=is%3Apr+author%3Amarkuswondrak+is%3Amerged)
 
-**02 — [Workflow Cockpit](https://github.com/markuswondrak/spec-kit-workflow-cockpit) · Creator**<br>
+**[Workflow Cockpit](https://github.com/markuswondrak/spec-kit-workflow-cockpit) · Creator**<br>
 Let agents execute. Keep the decisions. I built a terminal UI to follow a run,
 review the work and decide what happens next without switching tools.
 
-**03 — [Extended Flow](https://github.com/markuswondrak/spec-kit-extended-flow) · Creator**<br>
+**[Extended Flow](https://github.com/markuswondrak/spec-kit-extended-flow) · Creator**<br>
 My engineering playbook, packaged as runnable workflows. Check the implementation
 against the spec, fix what's missing and bring the docs up to date before opening a PR.
 
