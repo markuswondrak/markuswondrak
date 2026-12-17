@@ -8,7 +8,7 @@
       <rect x="-175" width="350" height="294" rx="8" fill="#f4f1e8"/>
       <rect x="-166" y="9" width="332" height="198" fill="url(#grid)"/>
       <path d="M-151 222H151" stroke="#191a17" stroke-width="2"/>
-      <rect x="-151" y="239" width="46" height="33" rx="2" fill="#ff541c"/>
+      <rect x="-151" y="239" width="46" height="33" rx="2" fill="#aa5b00"/>
     </g>
     <ellipse id="bore" rx="10" ry="5" fill="#191a17" stroke="none"/>
     <g id="dial">
@@ -18,7 +18,7 @@
     </g>
     <g id="switch">
       <path d="M0 0v5l24 12 18-9V3" fill="#191a17"/>
-      <path d="M0 0l18-9 24 12-18 9Z" fill="#ff541c"/>
+      <path d="M0 0l18-9 24 12-18 9Z" fill="#aa5b00"/>
     </g>
     <path id="page-line" d="M0 0q18 4 36 23" fill="none" stroke-width="3"/>
   </defs>
@@ -38,9 +38,9 @@
       <use href="#bore" x="-64" y="18"/><use href="#bore" x="64" y="18"/>
       <use href="#bore" y="37"/>
       <ellipse rx="54" ry="27" fill="#191a17"/>
-      <path d="M-48-24V0a48 24 0 0 0 96 0v-24" fill="#ff541c"/>
-      <path d="M14 23A48 24 0 0 0 48 0v-24H14" fill="#c13908"/>
-      <ellipse cy="-24" rx="48" ry="24" fill="#ff541c"/>
+      <path d="M-48-24V0a48 24 0 0 0 96 0v-24" fill="#aa5b00"/>
+      <path d="M14 23A48 24 0 0 0 48 0v-24H14" fill="#9a4000"/>
+      <ellipse cy="-24" rx="48" ry="24" fill="#aa5b00"/>
       <ellipse cy="-24" rx="30" ry="15" fill="#191a17"/>
       <path d="M-24-78v52a24 12 0 0 0 48 0v-52" fill="#bbb9ad"/>
       <path d="M-15-78v51" stroke="#faf8ef" stroke-width="5"/>
@@ -52,25 +52,25 @@
       <path d="M-120 0v36l108 54V54" fill="#bbb9ad"/>
       <path d="M-120 0L12-66 120-12-12 54Z"/>
       <path d="M-108 16l48 24m-48-16 48 24m-48-16 48 24" stroke-width="3"/>
-      <path d="M-46 47l20 10v16l-20-10Z" fill="#ff541c"/>
+      <path d="M-46 47l20 10v16l-20-10Z" fill="#aa5b00"/>
       <path d="M8 62l54-27" stroke="#faf8ef" stroke-width="3"/>
-      <circle cx="96" cy="18" r="5" stroke="none" fill="#ff541c"/>
+      <circle cx="96" cy="18" r="5" stroke="none" fill="#aa5b00"/>
       <use href="#switch" x="-48" y="20"/><use href="#switch" x="-18" y="5"/>
       <path d="M14-7l46-23 32 16-46 23Z" fill="#191a17"/>
-      <path d="M37-2.5l8-4 11 1.5-6-11 11 1.5 8-4" stroke="#ff541c" fill="none" stroke-width="3"/>
+      <path d="M37-2.5l8-4 11 1.5-6-11 11 1.5 8-4" stroke="#aa5b00" fill="none" stroke-width="3"/>
       <use href="#dial" x="-72" y="-18"/><use href="#dial" x="-28" y="-40"/><use href="#dial" x="16" y="-62"/>
       <path d="M-72-18l-18-4M-28-40v-10M16-62l17-5" stroke-width="4"/>
     </g>
     <g transform="translate(905 118)">
       <path d="M-128-12v9L24 73l104-52v-9" fill="#191a17"/>
-      <path d="M-128-12L-24-64 128 12 24 64Z" fill="#ff541c"/>
+      <path d="M-128-12L-24-64 128 12 24 64Z" fill="#aa5b00"/>
       <path d="M-120-32v20Q-84 0-48 24Q-12 36 24 60V40L120-8-24-80Z"/>
       <path d="M24 40v20l96-48V-8Z" fill="#bbb9ad"/>
       <path d="M-120-22Q-84-23-48 14Q-12 13 24 50l96-48M-48 4v20" stroke-width="1.6" fill="none"/>
-      <path d="M-16 21q10 4 20 11l-11 42-7-13-13 3Z" fill="#ff541c"/>
+      <path d="M-16 21q10 4 20 11l-11 42-7-13-13 3Z" fill="#aa5b00"/>
       <path d="M-120-32Q-84-44-48 4L48-44Q12-92-24-80Z"/>
       <path d="M-48 4Q-12-8 24 40L120-8Q84-56 48-44Z"/>
-      <path d="M-82-42Q-62-38-42-16L22-48Q2-70-18-74Z" fill="#ff541c"/>
+      <path d="M-82-42Q-62-38-42-16L22-48Q2-70-18-74Z" fill="#aa5b00"/>
       <path d="M-53-51l9 4 22-11 10 7-22 11 8 7" fill="none" stroke-width="3.5"/>
       <path d="M53-36q14 3 28 15" stroke-width="6" fill="none"/>
       <use href="#page-line" x="31" y="-25"/><use href="#page-line" x="15" y="-17"/>
@@ -78,8 +78,8 @@
     </g>
   </g>
   <g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="24" fill="#191a17">
-    <text x="47" y="264" text-anchor="middle">01</text><text x="85" y="264">THE ENGINE</text>
-    <text x="412" y="264" text-anchor="middle">02</text><text x="450" y="264">THE CONTROLS</text>
-    <text x="777" y="264" text-anchor="middle">03</text><text x="815" y="264">THE PLAYBOOK</text>
+    <text x="47" y="264" text-anchor="middle" fill="#faf8ef">01</text><text x="85" y="264">THE ENGINE</text>
+    <text x="412" y="264" text-anchor="middle" fill="#faf8ef">02</text><text x="450" y="264">THE CONTROLS</text>
+    <text x="777" y="264" text-anchor="middle" fill="#faf8ef">03</text><text x="815" y="264">THE PLAYBOOK</text>
   </g>
 </svg>
