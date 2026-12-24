@@ -34,7 +34,7 @@ and [Spec Kit Skill](https://github.com/markuswondrak/spec-kit-skill) for workin
 ## 03 / Engineering activity
 
 <!-- activity:start -->
-![280 contributions and commits in 7 public repositories over 90 days, 15 merged Spec Kit PRs all time](assets/activity.svg)
+![273 contributions and commits in 7 public repositories over 90 days, 15 merged Spec Kit PRs all time](assets/activity.svg)
 <!-- activity:end -->
 
 ## 04 / Writing
